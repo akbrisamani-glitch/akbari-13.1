@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>خرید و فروش خودرو</title>
+
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>خرید و فروش خودرو</h2>
+  <button class="icon-btn" aria-label="menu">
+    <span class="material-icons">menu</span>
+  </button>
+</header>
+
+<main>
+  <h3>ثبت آگهی خودرو</h3>
+
+  <!-- Text Fields -->
+  <div class="md-text-field">
+    <input type="text" required>
+    <label>نام خودرو</label>
+  </div>
+
+  <div class="md-text-field">
+    <input type="text" required>
+    <label>مدل</label>
+  </div>
+
+  <div class="md-text-field">
+    <input type="number" required>
+    <label>قیمت (تومان)</label>
+  </div>
+
+  <!-- Radio Buttons -->
+  <h4>نوع خودرو</h4>
+  <label class="option">
+    <input type="radio" name="type" checked>
+    <span>ایرانی</span>
+  </label>
+
+  <label class="option">
+    <input type="radio" name="type">
+    <span>خارجی</span>
+  </label>
+
+  <!-- Checkboxes -->
+  <h4>وضعیت خودرو</h4>
+  <label class="option">
+    <input type="checkbox" checked>
+    <span>کارکرده</span>
+  </label>
+
+  <label class="option">
+    <input type="checkbox" disabled>
+    <span>صفر کیلومتر (غیرفعال)</span>
+  </label>
+
+</main>
+
+<footer></footer>
+
+<!-- FAB Go To Top -->
+<button class="fab" id="goTop" aria-label="go to top">
+  <span class="material-icons">arrow_upward</span>
+</button>
+
+<!-- JS -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
